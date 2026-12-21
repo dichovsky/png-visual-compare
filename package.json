@@ -85,18 +85,18 @@
         "pngjs": "~7.0.0"
     },
     "devDependencies": {
-        "@babel/parser": "~8.1.7",
+        "@babel/parser": "~8.1.9",
         "@jest/globals": "~30.5.2",
-        "@playwright/test": "~1.66.0",
+        "@playwright/test": "~1.66.1",
         "@types/node": "~26.6.12",
         "@types/pngjs": "~6.0.5",
         "@vitest/coverage-v8": "~5.1.2",
         "expect": "~30.5.2",
         "jest": "~30.5.2",
-        "oxfmt": "~0.82.0",
-        "oxlint": "~1.97.0",
+        "oxfmt": "~0.83.0",
+        "oxlint": "~1.98.0",
         "pixelmatch": "~8.0.0",
-        "typescript": "~7.0.2",
+        "typescript": "~7.1.2",
         "vitest": "~5.1.2"
     },
     "peerDependencies": {
