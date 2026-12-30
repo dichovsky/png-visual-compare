@@ -125,7 +125,7 @@
     "overrides": {
         "deepmerge": "~4.1.2",
         "glob": "~15.0.3",
-        "minimatch": "~11.0.13"
+        "minimatch": "~11.0.31"
     },
     "os": [
         "darwin",
